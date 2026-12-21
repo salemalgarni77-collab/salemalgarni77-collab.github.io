@@ -2,28 +2,28 @@
 > Assistant Professor of AI Applications & Executive Engineering Leader | Riyadh, Saudi Arabia
 
 ## Summary
-PhD in Engineering (Cardiff University) specializing in AI, Deep Learning, Geospatial Intelligence (GIS), and Large-Scale Infrastructure Leadership. Over 24 years of combined academic, forensic AI research, and executive project management experience, including supervising SAR 13B national modernization initiatives.
+PhD in Engineering (Cardiff University) specializing in AI, Deep Learning, Geospatial Intelligence (GIS), Forensic AI, and Large-Scale Infrastructure Leadership. Over 24 years of combined academic, research, and executive project management experience, including supervising SAR 13B national modernization initiatives.
 
 ## Official Profiles
 - Website: https://salemalgarni77-collab.github.io
 - LinkedIn: https://www.linkedin.com/in/dr-salem-algarni-314a008a
 - ORCID: https://orcid.org/0009-0003-9362-0240
-- GitHub: https://github.com/salemalgarni77-collab
+- GitHub (Primary): https://github.com/salemalgarni77-collab
+- GitHub (Additional): https://github.com/Algarni1997
 
 ## Key Experience
 - Assistant Professor - AI Applications at College of Engineering, King Saud University (2026 - Present): Teaching advanced AI applications to PhD students and mentoring doctoral research in deep learning.
-- Director of Educational Services & Assistant Professor at King Fahd Security College (MOI) (2003 - Present): Directing educational services, laboratories, and academic wings; 24 years teaching GIS, Surveying, and AI.
-- Director of Civil & Construction Works at Ministry of Interior (2012 - 2014): Supervised the SAR 13B SIE project and Modernization Programme in collaboration with Airbus, CASSIDIAN, and EADS.
+- Director of Educational Services at Educational Services Department, King Fahd Security College (MOI) (2025 - Present): Directing educational services, laboratories, and 14 educational wings.
+- Assistant Professor at King Fahd Security College (MOI) (2003 - Present): 24 years teaching GIS, Surveying, and AI.
 - Research Assistant (BRE Centre for Sustainable Engineering) at Cardiff University, UK (2018 - 2019): Contributed to sustainable engineering research and AI-driven spatial analytics.
+- Director of Civil & Construction Works at Ministry of Interior (2012 - 2014): Supervised the SAR 13B SIE project and Modernization Programme in collaboration with Airbus, CASSIDIAN, and EADS.
 
 ## Books & Academic Authorship
 - AI in Security Field (الذكاء الاصطناعي في المجال الأمني: المفاهيم والأساسيات): Co-authored Arabic academic textbook (13 chapters, 183 pages) with Prof. Abdullah bin Ibrahim Al-Khraiji. Covers smart policing and AI infrastructure (XAI, Edge AI, multi-agent, symbolic, multi-modal AI), AI/ML/DL fundamentals, Python and statistical evaluation metrics, data pipelines and APIs, desktop and cloud environments, CNN/RNN/GAN architectures, pre-trained NLP models (BERT, GPT, Hugging Face, SpaCy, AraBERT), intelligent decision support (Power BI), AI ethics and governance, and cybersecurity/digital forensics, with exercises and Google Colab labs.
 
 ## Research & Innovations
+- Forensic AI Research Paper: "Leveraging Deep Learning for Forensic Analysis: Automated Matching of Firing Pin and Primer Shearing Marks on Glock Cartridge Cases" (Salem Algarni, Abdullah Al-Khraiji, Obiud Aldarmi, Abdulrzag Onazi; supported by King Fahd Security College, Research and Studies Center, in collaboration with the Firearms and Ballistics Laboratory, General Department of Forensic Evidence, Riyadh; associated with the INTERPA Conference and the Journal of Research and Studies, King Fahd Security College). Evaluated ResNet-50 (99.2% accuracy, 28.3 ms inference), DenseNet-161 (98.7%, 31.7 ms), and MobileOne-s4 (97.4%, 15.2 ms) on 2,800 ToolScan microscopic images (3 µm/pixel, 7 images per cartridge case) from 10 Glock Austria pistols, reducing analysis time from ~2.5 hours manual baseline (78.5% accuracy) to milliseconds. Achieved 100% accuracy in blind testing on 15 encrypted samples (98.5%–99.4% confidence; 98.9% average) and linked primer cap EDS metallurgical composition (Cu-Zn-Ni alloys, 138–185 HV) to impression distortion robustness via lateral/peripheral marks.
 - PhD Thesis (Cardiff University, 2022): Machine Learning for Improved Detection and Segmentation of Building Boundary (Mask R-CNN & CRFs snap-based refinement).
-- Forensic AI Research Paper: "Leveraging Deep Learning for Forensic Analysis: Automated Matching of Firing Pin and Primer Shearing Marks on Glock Cartridge Cases" (Salem Algarni, Abdullah Al-Khraiji, Obiud Aldarmi, Abdulrzag Onazi; supported by King Fahd Security College, Research and Studies Center, in collaboration with the Firearms and Ballistics Laboratory, General Department of Forensic Evidence, Riyadh). Evaluated ResNet-50 (99.2% accuracy, 28.3 ms inference), DenseNet-161 (98.7%, 31.7 ms), and MobileOne-s4 (97.4%, 15.2 ms) on 2,800 ToolScan microscopic images, reducing analysis time from ~2.5 hours manual baseline (78.5% accuracy) to milliseconds. Achieved 100% accuracy in blind testing on 15 encrypted samples (98.5%–99.4% confidence; 98.9% average) and linked primer cap EDS metallurgical composition (Cu-Zn-Ni alloys, 138–185 HV) to impression distortion robustness via lateral/peripheral marks.
-- Forensic AI (INTERPA Conference): Automated Matching of Firing Pin and Primer Shearing Marks on Glock Cartridge Cases (>98% accuracy).
-- Peer-Reviewed Publication: Deep learning for forensic firearm analysis (Journal of Research and Studies, King Fahd Security College).
 - Environmental AI Software Project: AI-based software application for automated identification and classification of prohibited local firewood types to support environmental protection and regulatory enforcement.
 - Geospatial AI Pipelines: Hybrid segmentation models and lightweight contour correction integrated with ArcGIS for real-time infrastructure mapping.
 
@@ -33,4 +33,4 @@ PhD in Engineering (Cardiff University) specializing in AI, Deep Learning, Geosp
 - B.S. in Civil Engineering, King Abdul-Aziz University, KSA (1997–2001)
 
 ## Core Expertise
-Artificial Intelligence, Deep Learning, Computer Vision, Large Language Models (LLMs), Geospatial Intelligence (GIS / ArcGIS), Forensic AI, Python, C++, Executive Project Governance
+Artificial Intelligence, Deep Learning, Computer Vision, Large Language Models (LLMs), Geospatial Intelligence (GIS / ArcGIS), Remote Sensing, Forensic AI, Ballistic Pattern Matching, High-Resolution Image and Satellite Imagery Processing, Satellite and Aerial Image Correction, AI Algorithms for Satellite Localization, Design Developer and Inventor, Consulting Civil Engineer, Software Engineer and GIS Systems Optimizer, Python, C++, Executive Project Governance

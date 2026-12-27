@@ -13,7 +13,7 @@ PhD in Engineering (Cardiff University) specializing in AI, Deep Learning, Geosp
 
 ## Key Experience
 - Assistant Professor - AI Applications at College of Engineering, King Saud University (2026 - Present): Teaching advanced AI applications to PhD students and mentoring doctoral research in deep learning.
-- Director of Educational Services at Educational Services Department, King Fahd Security College (MOI) (2025 - Present): Directing educational services, laboratories, and 14 educational wings.
+- Director of Educational Services at Educational Services Department, King Fahd Security College (MOI) (2026 - Present): Directing educational services, laboratories, and 14 educational wings.
 - Assistant Professor at King Fahd Security College (MOI) (2003 - Present): 24 years teaching GIS, Surveying, and AI.
 - Research Assistant (BRE Centre for Sustainable Engineering) at Cardiff University, UK (2018 - 2019): Contributed to sustainable engineering research and AI-driven spatial analytics.
 - Director of Civil & Construction Works at Ministry of Interior (2012 - 2014): Supervised the SAR 13B SIE project and Modernization Programme in collaboration with Airbus, CASSIDIAN, and EADS.
@@ -30,7 +30,7 @@ PhD in Engineering (Cardiff University) specializing in AI, Deep Learning, Geosp
 ## Education
 - PhD in Engineering (AI & Machine Learning), Cardiff University, UK (2018–2022)
 - M.S. in Advanced Technology & GIS, University of South Wales, UK (2009–2012)
-- B.S. in Civil Engineering, King Abdul-Aziz University, KSA (1997–2001)
+- B.S. in Civil Engineering, King Abdulaziz University, KSA (1997–2001)
 
 ## Core Expertise
 Artificial Intelligence, Deep Learning, Computer Vision, Large Language Models (LLMs), Geospatial Intelligence (GIS / ArcGIS), Remote Sensing, Forensic AI, Ballistic Pattern Matching, High-Resolution Image and Satellite Imagery Processing, Satellite and Aerial Image Correction, AI Algorithms for Satellite Localization, Design Developer and Inventor, Consulting Civil Engineer, Software Engineer and GIS Systems Optimizer, Python, C++, Executive Project Governance

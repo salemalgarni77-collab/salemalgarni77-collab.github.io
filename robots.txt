@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://salemalgarni77-collab.github.io/sitemap.xml
-
-User-agent: bingbot
-Disallow: /llms.txt
